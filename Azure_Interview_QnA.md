@@ -569,4 +569,4 @@ I'd apply several practices: use **Basic Logs** or **Auxiliary Logs** tables (lo
 
 ---
 
-*End of guide. Good luck with your interview preparation!*
+*Good luck with your interview preparation!*
